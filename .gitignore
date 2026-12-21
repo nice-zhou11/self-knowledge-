@@ -1,0 +1,5 @@
+# 忽略本地编辑器和操作系统生成的文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
